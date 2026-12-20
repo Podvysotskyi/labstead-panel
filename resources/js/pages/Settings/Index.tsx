@@ -439,8 +439,7 @@ export default function SettingsIndex({
                             <AlertTitle className="text-xs font-semibold">Control Plane Stack (Host 0)</AlertTitle>
                             <AlertDescription className="text-xs">
                                 Atomic self-updates via Host 0&apos;s native{' '}
-                                <code className="font-mono">labstead-agent</code> and Docker Compose management arrive
-                                in Phase 3 &amp; Phase 7.
+                                <code className="font-mono">labstead-agent</code> are coming in a future release.
                             </AlertDescription>
                         </Alert>
                     ) : null}

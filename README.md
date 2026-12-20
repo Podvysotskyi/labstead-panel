@@ -17,5 +17,3 @@ cargo fmt --all --check && cargo clippy --all-targets -- -D warnings && cargo te
 # Frontend verification
 npm run types:check && npm run check && npm run build
 ```
-
-See the root Labstead repository (`docs/`) for the architecture, schema, wire protocol contract, and phased roadmap.

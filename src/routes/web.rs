@@ -134,7 +134,7 @@ pub fn routes(route: &mut Router) {
         route.patch("/settings", settings::update);
         route.patch("/settings/oauth/{provider}", oauth_provider_settings::update);
 
-        // Future Phase 4–7 hubs (prototype views protected by auth)
+        // Upcoming hubs (prototype views protected by auth)
         route.get("/apps", prototype::apps_index);
         route.get("/apps/{app}", prototype::apps_show);
         route.get("/sites", prototype::sites_index);

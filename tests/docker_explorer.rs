@@ -103,7 +103,7 @@ async fn docker_containers_actions_bulk_protection_and_recreate_work_with_agent(
                         {
                             RpcResult::err(
                                 ERROR_CODE_CONFLICT,
-                                "Control Plane containers are protected from Stop, Kill, Recreate, and Remove (ADR-0007).",
+                                "Control Plane containers are protected from Stop, Kill, Recreate, and Remove.",
                             )
                         } else {
                             RpcResult::ok(json!({ "container_id": container_id, "ok": true }))

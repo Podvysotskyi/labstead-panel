@@ -111,7 +111,7 @@ export default function ContainersIndex({ servers, containers }: ContainersIndex
 
     const runAction = async (c: FleetContainerItem, op: ContainerOp) => {
         if (isControlPlaneContainer(c) && ['stop', 'pause', 'kill', 'remove'].includes(op)) {
-            toast.error('Control Plane containers are protected from Stop/Kill/Remove (ADR-0007).');
+            toast.error('Control Plane containers are protected from Stop/Kill/Remove.');
             return;
         }
         const res = await fetch(`/servers/${c.server_id}/containers/${encodeURIComponent(c.id)}/actions`, {
